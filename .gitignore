@@ -1,0 +1,8 @@
+.metadata/
+target/
+**/target/
+*.log
+*.class
+.idea/
+.vscode/
+.DS_Store
